@@ -1,0 +1,25 @@
+amcl:
+  ros__parameters:
+    use_sim_time: true
+
+    base_frame_id: "base_footprint"
+    odom_frame_id: "odom"
+    global_frame_id: "map"
+
+    scan_topic: "/scan"
+    map_topic: "/map"
+    tf_broadcast: true
+
+    robot_model_type: "nav2_amcl::DifferentialMotionModel"
+    laser_model_type: "likelihood_field"
+
+    laser_min_range: 0.5
+    laser_max_range: 20.0
+    max_beams: 60
+
+    min_particles: 500
+    max_particles: 2000
+
+    transform_tolerance: 1.0
+    update_min_d: 0.10
+    update_min_a: 0.10

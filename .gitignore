@@ -1,0 +1,44 @@
+# ROS2 编译文件
+sentry_ws/build/
+sentry_ws/install/
+sentry_ws/log/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件和压缩包
+*.bak
+*.tmp
+*.tar.gz
+*.zip
+
+# ROS 录制和数据库文件
+*.bag
+*.db3
+*.mcap
+
+# 演示视频
+*.mp4
+*.mov
+
+# 临时 TF 图文件
+frames_*.gv
+frames_*.pdf
+
+# 外部第三方依赖
+sentry_ws/src/Livox-SDK2/
+sentry_ws/src/livox_ros_driver2/
+sentry_ws/src/point_lio/
