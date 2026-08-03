@@ -42,3 +42,6 @@ frames_*.pdf
 sentry_ws/src/Livox-SDK2/
 sentry_ws/src/livox_ros_driver2/
 sentry_ws/src/point_lio/
+
+# 本地参数备份
+sentry_ws/src/sentry_navigation/config/nav2_params_before_dynamic_test.yaml
