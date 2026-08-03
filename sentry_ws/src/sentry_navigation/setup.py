@@ -49,6 +49,7 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'mission_state_machine = sentry_navigation.mission_state_machine:main',
             'multi_goal_nav = sentry_navigation.multi_goal_nav:main',
         ],
     },
